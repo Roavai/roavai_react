@@ -41,7 +41,7 @@ function Careers() {
                             <ul className="list-disc list-inside space-y-2 text-gray-300 text-sm">
                                 <li>Duration: Minimum 4 Months</li>
                                 <li>Mode: In-office (Full-time)</li>
-                                <li>Location: BTM 1st Stage, Bangalore</li>
+                                <li>Location: Bejai, Mangalore</li>
                                 <li>Website: www.roavai.com</li>
                             </ul>
                         </div>
