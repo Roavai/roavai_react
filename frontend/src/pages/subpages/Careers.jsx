@@ -50,7 +50,7 @@ function Careers() {
                         <div className="flex flex-col sm:flex-row items-start sm:items-center gap-4">
                             <span className="text-base md:text-lg text-gray-400">Apply Now</span>
                             <a
-                                href="mailto:info@roavai.com,sachinmc@roavai.com,prathwi@roavai.com,parth@roavai.com"
+                                href="mailto:info@roavai.com,prathwi@roavai.com,parth@roavai.com"
                                 className="font-opensans explore-button"
                             >
                                 info@roavai.com

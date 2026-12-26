@@ -297,10 +297,10 @@ function Navbar() {
                     </h3>
 
                     <a
-                        href="tel:+917259544880"
+                        href="tel:+919028055503"
                         className="block font-primary text-sm tracking-widest text-gray-300 hover:text-white transition-colors"
                     >
-                        📞 +91 7259544880
+                        📞 +91 9028055503
                     </a>
                     <a
                         href="tel:+918618035867"
